@@ -1,7 +1,7 @@
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>T12综合资源导航中心</title>
     <style>
         * {
@@ -11,30 +11,30 @@
             font-family: "Microsoft YaHei", sans-serif;
         }
         body {
-            background-color: #12151c;
-            color: #e8e8e8;
-            padding: 40px 20px;
-            max-width: 1400px;
+            background-color: #ffffff;
+            color: #1e1e1e;
+            padding: 20px 20px 40px;  /* 上边距减小，内容整体上移 */
+            max-width: 1200px;        /* 限制最大宽度，居中效果更明显 */
             margin: 0 auto;
         }
         h1 {
             text-align: center;
-            margin-bottom: 50px;
-            color: #40a9ff;
+            margin-bottom: 30px;      /* 标题下边距减小 */
+            color: #1677ff;
             letter-spacing: 2px;
         }
         .category-wrap {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(3, 1fr); /* 固定三列，与截图一致 */
             gap: 24px;
-            margin-bottom: 40px;
+            margin-bottom: 30px;      /* 下边距减小 */
         }
         .category-card {
-            background: #1e232d;
+            background: #f5f7fa;
             border-radius: 14px;
             padding: 28px 20px;
             cursor: pointer;
-            border: 1px solid #2c323f;
+            border: 1px solid #d9dde6;
             transition: all 0.25s ease;
             display: flex;
             flex-direction: column;
@@ -42,9 +42,9 @@
             text-align: center;
         }
         .category-card:hover {
-            border-color: #40a9ff;
+            border-color: #1677ff;
             transform: translateY(-4px);
-            box-shadow: 0 8px 24px rgba(64, 169, 255, 0.15);
+            box-shadow: 0 8px 24px rgba(22, 119, 255, 0.15);
         }
         .card-icon {
             font-size: 42px;
@@ -56,70 +56,78 @@
             font-weight: 600;
             margin-bottom: 8px;
             order: 2;
+            color: #1e1e1e;
         }
         .card-desc {
-            color: #94a3b8;
+            color: #5a6a7e;
             font-size: 14px;
             order: 3;
         }
         .site-panel {
-            background: #1e232d;
+            background: #f5f7fa;
             border-radius: 14px;
             padding: 24px;
             margin-top: 16px;
             display: none;
-            border: 1px solid #2c323f;
+            border: 1px solid #d9dde6;
         }
         .site-panel.active {
             display: block;
         }
         .panel-title {
             font-size: 16px;
-            color: #40a9ff;
+            color: #1677ff;
             margin-bottom: 18px;
             padding-bottom: 10px;
-            border-bottom: 1px solid #2c323f;
+            border-bottom: 1px solid #d9dde6;
         }
         .site-list {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-            gap: 12;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 12px;
         }
         .site-item a {
             display: block;
             padding: 10px 14px;
-            background: #272d3a;
+            background: #eef0f4;
             border-radius: 8px;
-            color: #e8e8;
+            color: #1e1e1e;
             text-decoration: none;
             transition: 0.2s;
             font-size: 14px;
         }
         .site-item a:hover {
-            background: #40a9ff;
-            color: #fff;
+            background: #1677ff;
+            color: #ffffff;
         }
         .footer-info {
-            margin-top: 60px;
+            margin-top: 40px;         /* 底部间距减小 */
             text-align: center;
             padding-top: 20px;
-            border-top: 1px solid #2c323f;
-            color: #888;
+            border-top: 1px solid #d9dde6;
+            color: #6a7a8e;
             font-size: 15px;
         }
         .footer-info a {
-            color: #40a9ff;
+            color: #1677ff;
             text-decoration: none;
         }
         .footer-info a:hover {
             text-decoration: underline;
         }
+        /* 响应式：小屏改为两列或单列 */
         @media (max-width: 768px) {
             body {
-                padding: 20px 12px;
+                padding: 16px 12px 30px;
             }
             .category-wrap {
-                grid-template-columns: 1fr 1fr;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 16px;
+            }
+        }
+        @media (max-width: 480px) {
+            .category-wrap {
+                grid-template-columns: 1fr;
             }
         }
     </style>
@@ -174,13 +182,11 @@
             <div class="site-item"><a href="https://www.zhaopin.com/" target="_blank">智联招聘</a></div>
             <div class="site-item"><a href="https://www.liepin.com/" target="_blank">猎聘网</a></div>
             <div class="site-item"><a href="https://www.job5156.com/" target="_blank">智通直聘</a></div>
-            <div class="site-item"><a href="https://maimai.cn/" target="_blank">脉脉</a></div>
-            <div class="site-item"><a href="https://www.yupao.com/" target="_blank">鱼泡网</a></div>
-            <div class="site-item"><a href="https://passport.58.com/" target="_blank">58直聘</a></div>
             <div class="site-item"><a href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html" target="_blank">国家公务员局</a></div>
             <div class="site-item"><a href="https://www.gongkaoleida.com/" target="_blank">公考雷达</a></div>
             <div class="site-item"><a href="https://www.shixi.com/" target="_blank">实习僧</a></div>
             <div class="site-item"><a href="https://www.yingjiesheng.com/" target="_blank">应届生求职网</a></div>
+            <div class="site-item"><a href="https://maimai.cn/" target="_blank">脉脉</a></div>
             <div class="site-item"><a href="https://davy091026.github.io/davy/" target="_blank">T12职业优势测评系统</a></div>
         </div>
     </div>
@@ -238,7 +244,7 @@
         </div>
     </div>
 
-    <!-- 在线工具面板（已添加SmallPDF） -->
+    <!-- 在线工具面板 -->
     <div class="site-panel" id="tool">
         <div class="panel-title">在线工具站点列表</div>
         <div class="site-list">
@@ -278,7 +284,7 @@
         </div>
     </div>
 
-    <!-- 底部抖音可点击跳转（JS双兼容跳转） -->
+    <!-- 底部抖音可点击跳转 -->
     <div class="footer-info">
         T12设计人综合资源导航中心：DAVY<a href="javascript:openDouyin();"> 抖音号（d190564680）</a>
     </div>
@@ -287,26 +293,23 @@
         // 卡片切换逻辑
         const cards = document.querySelectorAll('.category-card');
         const panels = document.querySelectorAll('.site-panel');
-        cards.forEach(card => {
-            card.onclick = function(){
-                let targetId = this.getAttribute('data-target');
-                let targetBox = document.getElementById(targetId);
-                panels.forEach(p=>p.classList.remove('active'));
+        cards.forEach(function(card) {
+            card.onclick = function() {
+                var targetId = this.getAttribute('data-target');
+                var targetBox = document.getElementById(targetId);
+                panels.forEach(function(p) { p.classList.remove('active'); });
                 targetBox.classList.toggle('active');
-            }
+            };
         });
 
         // 抖音跳转兼容代码
-        function openDouyin(){
-            // 优先唤起APP
-            let appUrl = "snssdk1128://user/profile/d190564680";
-            let webUrl = "https://v.douyin.com/d190564680";
+        function openDouyin() {
+            var appUrl = "snssdk1128://user/profile/d190564680";
+            var webUrl = "https://v.douyin.com/d190564680";
             window.location.href = appUrl;
-            // 2秒未唤起自动跳网页版
-            setTimeout(()=>{
+            setTimeout(function() {
                 window.location.href = webUrl;
             }, 2000);
         }
     </script>
 </body>
-</html>
