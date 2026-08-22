@@ -182,11 +182,12 @@
             <div class="site-item"><a href="https://www.zhaopin.com/" target="_blank">智联招聘</a></div>
             <div class="site-item"><a href="https://www.liepin.com/" target="_blank">猎聘网</a></div>
             <div class="site-item"><a href="https://www.job5156.com/" target="_blank">智通直聘</a></div>
+            <div class="site-item"><a href="https://maimai.cn/" target="_blank">脉脉</a></div>
+            <div class="site-item"><a href="(https://www.yupao.com/" target="_blank">鱼泡直聘</a></div>           
             <div class="site-item"><a href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/home/gkhome.html" target="_blank">国家公务员局</a></div>
             <div class="site-item"><a href="https://www.gongkaoleida.com/" target="_blank">公考雷达</a></div>
             <div class="site-item"><a href="https://www.shixi.com/" target="_blank">实习僧</a></div>
             <div class="site-item"><a href="https://www.yingjiesheng.com/" target="_blank">应届生求职网</a></div>
-            <div class="site-item"><a href="https://maimai.cn/" target="_blank">脉脉</a></div>
             <div class="site-item"><a href="https://davy091026.github.io/davy/" target="_blank">T12职业优势测评系统</a></div>
         </div>
     </div>
