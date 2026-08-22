@@ -197,15 +197,20 @@
         <div class="site-list">
             <div class="site-item"><a href="https://www.baidu.com/" target="_blank">百度</a></div>
             <div class="site-item"><a href="https://www.doubao.com/" target="_blank">豆包</a></div>
-            <div class="site-item"><a href="https://qianwen.aliyun.com/" target="_blank">千问</a></div>
+            <div class="site-item"><a href="https://qianwen.aliyun.com/" target="_blank">千问/通义万象</a></div>
             <div class="site-item"><a href="https://www.deepseek.com/" target="_blank">DeepSeek</a></div>
             <div class="site-item"><a href="https://chat.baidu.com/?enter_type=yiyan_site" target="_blank">文心</a></div>
             <div class="site-item"><a href="https://kimi.moonshot.cn/" target="_blank">KIMI</a></div>
             <div class="site-item"><a href="https://yuanbao.tencent.com/" target="_blank">元宝</a></div>
             <div class="site-item"><a href="https://jimeng.jianying.com/ai-tool/home/" target="_blank">即梦</a></div>
-            <div class="site-item"><a href="https://tongyi.aliyun.com/" target="_blank">通义万相</a></div>
+            <div class="site-item"><a href="https://www.workbuddy.cn/app" target="_blank">WorkBuddy</a></div>
             <div class="site-item"><a href="https://www.zhipuai.cn/" target="_blank">智谱清言</a></div>
-            <div class="site-item"><a href="https://www.canva.cn/" target="_blank">Canva可画AI</a></div>
+            <div class="site-item"><a href="https://www.canva.cn/" target="_blank">Canva可画</a></div>
+            <div class="site-item"><a href="https://metaso.cn/" target="_blank">秘塔</a></div>
+            <div class="site-item"><a href="https://www.kimi.com/" target="_blank">kimi</a></div>
+            <div class="site-item"><a href="https://chatglm.cn/main/alltoolsdetail?lang=zh" target="_blank">智谱清言</a></div>
+            <div class="site-item"><a href="https://ima.qq.com/" target="_blank">ima</a></div>
+            <div class="site-item"><a href="https://work.trae.cn/" target="_blank">TRAE</a></div>
         </div>
     </div>
 
