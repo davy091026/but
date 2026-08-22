@@ -266,6 +266,7 @@
             <div class="site-item"><a href="https://cloudconvert.com/" target="_blank">CloudConvert格式转换</a></div>
             <div class="site-item"><a href="https://cli.im/" target="_blank">草料二维码</a></div>
             <div class="site-item"><a href="https://gaoding.com/" target="_blank">创客贴</a></div>
+            <div class="site-item"><a href="https://www.tukuppt.com/" target="_blank">熊猫办公</a></div>
             <div class="site-item"><a href="https://smallpdf.com/cn" target="_blank">SmallPDF</a></div>
             <div class="site-item"><a href="https://github.com/" target="_blank">GitHUB</a></div>
         </div>
