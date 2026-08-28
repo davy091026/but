@@ -205,11 +205,11 @@
             <div class="site-item"><a href="https://yuanbao.tencent.com/" target="_blank">元宝</a></div>
             <div class="site-item"><a href="https://jimeng.jianying.com/ai-tool/home/" target="_blank">即梦</a></div>
             <div class="site-item"><a href="https://www.workbuddy.cn/app" target="_blank">WorkBuddy</a></div>
-            <div class="site-item"><a href="https://www.zhipuai.cn/" target="_blank">智谱清言</a></div>
+            <div class="site-item"><a href="https://www.zhipuai.cn/" target="_blank">智谱</a></div>
             <div class="site-item"><a href="https://www.canva.cn/" target="_blank">Canva可画</a></div>
             <div class="site-item"><a href="https://metaso.cn/" target="_blank">秘塔</a></div>
             <div class="site-item"><a href="https://www.kimi.com/" target="_blank">kimi</a></div>
-            <div class="site-item"><a href="https://chatglm.cn/main/alltoolsdetail?lang=zh" target="_blank">智谱清言</a></div>
+            <div class="site-item"><a href="https://chatglm.cn/main/alltoolsdetail?lang=zh" target="_blank">清言</a></div>
             <div class="site-item"><a href="https://ima.qq.com/" target="_blank">ima</a></div>
             <div class="site-item"><a href="https://work.trae.cn/" target="_blank">TRAE</a></div>
         </div>
